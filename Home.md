@@ -1,1 +1,6 @@
-Welcome to the SunnyD_plumberAPI wiki!
+Welcome to the SunnyD_plumberAPI wiki! 
+
+Use the pages on the right to:
+* learn more about the API
+* edit code and deploy the API container, and
+* troubleshoot issues
