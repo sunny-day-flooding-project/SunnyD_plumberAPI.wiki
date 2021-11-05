@@ -12,7 +12,7 @@ This page walks through the deployment of the API on the Carolina Cloudapps plat
 # How-to
 1. Clone the project from GitHub to your local machine. More info about GitHub [here](https://lab.github.com/githubtraining/introduction-to-github)
 2. Make whatever edits you need to using RStudio by opening the project (`.Rproj`) from the GitHub repo and opening and editing the `entrypoint.R` or `plumber.R` files. 
-3. Close RStudio after edits are final, saved, and (if you want) tested within Rstudio.
+3. Close RStudio after edits are final, saved, and (if you want) tested within Rstudio. Testing & using the API requires a secret API Key. This is available in the project Teams thread (`Web and Database` > `Files` > `Docs` > `SunnyD_API_info.docx`).
 4. Push edits to GitHub. Verify that they were pushed by checking the repo online.
 5. Go [here](https://console.apps.cloudapps.unc.edu) and sign in, navigate to the project using the project dropdown near the upper left of the screen.
 6. Click on the **topology** tab on the left side of the screen and click on the circle icon representing the API (`sunnyd-plumber-api` as of writing).
